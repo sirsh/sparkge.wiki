@@ -1,0 +1,1 @@
+Welcome to the sparkge wiki where we discuss some of the concepts used by sparkge. This project is an exploration of evolution and random walks in program space, functional programming, vector-based programming, distributed programming and how these all come together. 
